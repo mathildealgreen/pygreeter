@@ -4,3 +4,4 @@ def great_user():
 
 great_user()
 
+print("This is a simple Python program.") 
